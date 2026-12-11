@@ -37,6 +37,8 @@ slower path resync (at most 51 late messages at 100 ms spacing), 1000 s
 unsynced clock skew, `state` commands always applied, and a planted instant-
 drift defect proving test sensitivity.
 
+See the [dispatch contract and deterministic fixtures](../docs/command-lateness.md).
+
 ## Prove
 
 ```sh
